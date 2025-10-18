@@ -1,0 +1,33 @@
+#universal-translator-output-box {
+    position: absolute;
+    z-index: 2147483647; 
+    padding: 8px 12px;
+    border-radius: 4px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    font-size: 14px;
+    line-height: 1.4;
+    max-width: 300px;
+    white-space: normal;
+    word-wrap: break-word;
+    cursor: default;
+    user-select: text; 
+    font-family: sans-serif;
+    color: white; 
+}
+
+/* Loading spinner style for fast feedback */
+.translator-loading-spinner {
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-top: 3px solid #fff;
+    border-radius: 50%;
+    width: 14px;
+    height: 14px;
+    animation: spin 1s linear infinite;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
